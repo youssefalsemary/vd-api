@@ -12,7 +12,7 @@ MUA = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.
 
 # preset -> yt-dlp format selector
 FMTS = {
-    "best": "bv*[ext=mp4]+ba[ext=m4a]/bv*+ba/b[ext=mp4]/b",
+    "best": "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/bv*[height<=1080]+ba/b[height<=1080]/b",
     "720": "bv*[height<=720][ext=mp4]+ba[ext=m4a]/bv*[height<=720]+ba/b[height<=720]/b",
     "480": "bv*[height<=480][ext=mp4]+ba[ext=m4a]/b[height<=480]/b",
     "audio": "ba[ext=m4a]/ba/b",
